@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', 'Noto Sans Telugu', 'Noto Sans Devanagari', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-[#f6f8f4] text-slate-800;
+  }
+}
+
+.gov-header-stripe {
+  background: linear-gradient(90deg, #1b391c 0%, #2f6c2e 55%, #428740 100%);
+}
+
+.card-agri {
+  @apply bg-white border border-agri-100 rounded-xl shadow-sm transition-all duration-200;
+}
+
+.card-agri:hover {
+  @apply shadow-md border-agri-200;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-agri-600 text-white font-semibold hover:bg-agri-700 active:scale-[0.99] transition disabled:opacity-60 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-agri-300 text-agri-800 font-semibold hover:bg-agri-50 transition;
+}
+
+.input-agri {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-800 focus:border-agri-500 focus:outline-none focus:ring-2 focus:ring-agri-200 transition;
+}
